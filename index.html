@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Luca ❤️ Andreea</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    text-align: center;
+    color: white;
+}
+
+/* Titlu */
+h1 {
+    margin-top: 30px;
+    font-size: 3em;
+}
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Galerie */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin: 40px 0;
+}
+
+.gallery img,
+.gallery video {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Mesaj */
+.message {
+    background: rgba(255,255,255,0.2);
+    padding: 25px;
+    border-radius: 20px;
+    font-size: 1.2em;
+}
+
+/* Întrebare */
+.question {
+    margin-top: 40px;
+    font-size: 2em;
+}
+
+/* Butoane */
+.buttons {
+    margin: 25px 0;
+}
+
+button {
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.yes { background: #ff2d55; color: white; }
+.no  { background: #333; color: white; }
+
+/* Inimi */
+.heart {
+    position: fixed;
+    top: -40px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+/* Overlay YES */
+.love-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.75);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9998;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.love-overlay.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.love-overlay img {
+    max-width: 85%;
+    max-height: 70%;
+    border-radius: 25px;
+    box-shadow: 0 25px 60px rgba(255,0,80,0.6);
+}
+
+.love-text {
+    margin-top: 25px;
+    font-size: 3em;
+    font-weight: 600;
+    color: #ff9fbf;
+}
+
+/* 404 */
+.error {
+    display: none;
+    margin-top: 120px;
+    font-size: 3em;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="main">
+
+<h1>Luca ❤️ Andreea</h1>
+
+<div class="gallery">
+    <img src="./imagine1.jpeg">
+    <img src="./img2.jpeg">
+    <img src="./img3.jpeg">
+    <img src="./img4.jpeg">
+
+    <video autoplay loop muted playsinline>
+        <source src="./Video1.mp4" type="video/mp4">
+    </video>
+    <video autoplay loop muted playsinline>
+        <source src="./Video2.mp4" type="video/mp4">
+    </video>
+    <video autoplay loop muted playsinline>
+        <source src="./Video3.mp4" type="video/mp4">
+    </video>
+    <video autoplay loop muted playsinline>
+        <source src="./Video4.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="message">
+    ❤️  For my love ❤️<br><br>
+   Once upon a time, in a world that felt both very big and very small, there lived a boy and a girl who did not know each other yet.<br><br>
+They walked different streets, made different mistakes, and carried different hopes in their hearts. Some days were bright and golden. Some days were heavy and gray. Sometimes they wondered, quietly and secretly, if true love was only something written in books — something that happened to other people.<br><br>
+But life has a gentle way of surprising us.<br><br>
+One ordinary day, in the middle of an ordinary moment, the boy saw the girl. It wasn’t fireworks or magic spells — just a simple glance that felt like the world had shifted slightly into place. And in that small second, he knew. Not loudly. Not dramatically. Just softly and surely — she was the one he wanted to know.<br><br>
+Their first date was supposed to happen… but it didn’t. Plans tangled themselves up, timing played tricks, and it became a tiny mess they would later laugh about. But sometimes the best stories begin with a little chaos.<br><br>
+When they finally sat across from each other at a small coffee shop something changed. The conversation wasn’t perfect. The silence wasn’t always smooth. But it was real. And real is far more powerful than perfect.<br><br>
+From that day on, they kept choosing each other.<br><br>
+Five months passed — five months of inside jokes, late-night talks, silly arguments, warm hugs, and learning how to love someone who is wonderfully, imperfectly human. They disagreed. They got frustrated. They said things they didn’t always mean. But they never walked away.<br><br>
+Because love, they discovered, is not about never fighting.<br><br>
+It is about staying.<br><br>
+It is about looking at someone on a difficult day and deciding, “I am still here.”<br><br>
+Maybe their love wasn’t shiny and flawless like in fairy tales. It was messy sometimes. Complicated. Sometimes hard. But in their eyes, it was perfect — not because it was easy, but because it was theirs.<br><br>
+And one quiet night, when the world felt uncertain and money was tight and dreams were still being built, the boy held the girl’s hand and said something simple and true:<br><br>
+“I might not be able to buy you that necklace right now. But I will always choose you.”<br><br>
+And that, more than gold or silver or sparkling jewels, was the greatest gift of all.<br><br>
+So they continued — not perfectly, but together.<br><br>
+And sometimes, that is the most beautiful kind of love there is.<br><br>
+</div>
+
+<div class="question">
+    Baby, do you want to be my Valentine? 💘
+</div>
+
+<div class="buttons">
+    <button class="yes" onclick="yesClick()">Yes 💕</button>
+    <button class="no" onclick="noClick()">No 💔</button>
+</div>
+
+</div>
+
+<!-- Overlay YES -->
+<div class="love-overlay" id="loveOverlay">
+    <img src="./imagine5.jpeg" alt="">
+    <div class="love-text">she said yes 💞</div>
+</div>
+
+<!-- Muzică -->
+<audio id="loveMusic">
+    <source src="./music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 404 -->
+<div class="error" id="error">
+    😢 404<br>
+    Love Not Found 💔
+</div>
+
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.textContent = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 4000);
+}
+
+function yesClick() {
+    document.getElementById("loveOverlay").classList.add("show");
+
+    const music = document.getElementById("loveMusic");
+    music.volume = 0.8;
+    music.play();
+
+    for (let i = 0; i < 160; i++) {
+        setTimeout(createHeart, i * 25);
+    }
+}
+
+function noClick() {
+    document.getElementById("main").style.display = "none";
+    document.getElementById("error").style.display = "block";
+}
+</script>
+
+</body>
+</html>
